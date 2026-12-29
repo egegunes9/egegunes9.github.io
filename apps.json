@@ -1,0 +1,18 @@
+[
+  {
+    "id": "6791997758",
+    "bundleId": "com.egegunes.GuardRush",
+    "name": "GuardRush: Gate Defense",
+    "taglineEN": "Hold the gate against endless waves",
+    "taglineTR": "Kapıyı bitmeyen dalgalara karşı savun",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/a8/b7/a9a8b799-3e66-f492-cf80-410a7c3b3386/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+    "id": "6787749083",
+    "bundleId": "com.egegunes.BalloonRush",
+    "name": "BalloonRush: Pop & Relax",
+    "taglineEN": "Pop balloons, chase the high score",
+    "taglineTR": "Balonları patlat, rekoru kovala",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/b5/ae/13b5ae68-73bf-4c17-08fd-4acb08f1417f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  }
+]
