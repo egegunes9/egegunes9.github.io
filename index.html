@@ -3,35 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ege Güneş — iOS Games</title>
+<title>Ege Güneş — iOS apps and games</title>
+<meta name="description" content="BalloonRush, GuardRush and Tasky: iOS games and apps by indie developer Ege Güneş.">
+<meta property="og:title" content="Ege Güneş — iOS apps and games">
+<meta property="og:description" content="BalloonRush, GuardRush and Tasky: iOS games and apps by an indie developer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://egegunes9.github.io/">
+<meta property="og:image" content="https://egegunes9.github.io/assets/icons/guardrush.png">
 <style>
-  body { margin:0; font-family:-apple-system,system-ui,sans-serif; background:#101528; color:#eef1f8;
-         display:flex; min-height:100vh; align-items:center; justify-content:center; }
-  main { text-align:center; padding:2rem; max-width:520px; }
-  h1 { font-size:1.6rem; margin-bottom:.4rem; }
-  p.sub { color:#9aa3bd; margin-top:0; }
-  .card { background:#1a2138; border-radius:16px; padding:1.1rem 1.3rem; margin:1rem 0; text-align:left;
-          display:flex; align-items:center; gap:.9rem; }
-  .em { font-size:2rem; }
-  .card b { display:block; }
-  .card span { color:#9aa3bd; font-size:.9rem; }
-  a { color:#7db3ff; text-decoration:none; }
-  footer { margin-top:1.4rem; font-size:.85rem; color:#707a96; }
+  :root {
+    --bg: #f4f5fa; --card: #ffffff; --ink: #1c2030; --muted: #5d6580; --line: #e3e6f0;
+    --accent: #3d5bd9; --accent-ink: #ffffff; --chip: #eceffa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1322; --card: #181d31; --ink: #eef1f8; --muted: #9aa3bd; --line: #262d47;
+            --accent: #7da2ff; --accent-ink: #0f1322; --chip: #222943; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 760px; margin: 0 auto; padding: 3.5rem 1.25rem 2.5rem; }
+  header h1 { font-size: 2rem; margin: 0 0 .35rem; letter-spacing: -.02em; }
+  header p { margin: 0; color: var(--muted); font-size: 1.05rem; max-width: 34rem; }
+  .lang { float: right; font-size: .85rem; }
+  .lang button { background: none; border: 0; color: var(--muted); cursor: pointer; padding: .2rem .35rem; font: inherit; }
+  .lang button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
+  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
+       margin: 2.6rem 0 .9rem; font-weight: 600; }
+  .app { display: flex; gap: 1.1rem; background: var(--card); border: 1px solid var(--line);
+         border-radius: 20px; padding: 1.2rem; margin-bottom: 1rem; }
+  .app img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
+  .app h3 { margin: 0; font-size: 1.15rem; }
+  .app .tag { color: var(--muted); font-size: .92rem; margin: .1rem 0 .55rem; }
+  .app p { margin: 0 0 .8rem; font-size: .95rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .9rem; }
+  .chips span { background: var(--chip); border-radius: 999px; padding: .15rem .6rem; font-size: .78rem; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem; font-size: .9rem; }
+  .links a { color: var(--accent); text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  .links a.store { background: var(--accent); color: var(--accent-ink); padding: .5rem 1rem;
+                   border-radius: 999px; font-weight: 600; }
+  .links a.store:hover { text-decoration: none; opacity: .9; }
+  .soon { opacity: .75; }
+  .soon .badge { display: inline-block; background: var(--chip); color: var(--muted); border-radius: 999px;
+                 padding: .45rem 1rem; font-size: .9rem; font-weight: 600; }
+  footer { margin-top: 2.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: .88rem; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+  footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 520px) {
+    main { padding-top: 2.2rem; }
+    .app { flex-direction: column; gap: .8rem; }
+    .app img { width: 72px; height: 72px; border-radius: 16px; }
+  }
+  [data-tr] { display: none; }
+  html[lang="tr"] [data-tr] { display: revert; }
+  html[lang="tr"] [data-en] { display: none; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Ege Güneş</h1>
-  <p class="sub">Indie iOS games</p>
-  <div class="card"><div class="em">🎈</div><div>
-    <b>BalloonRush: Pop &amp; Relax</b>
-    <span>Calm, combo-chasing balloon popper — <a href="https://apps.apple.com/app/id6787749083">App Store</a> · <a href="/balloonrush-privacy/">Privacy</a></span>
-  </div></div>
-  <div class="card"><div class="em">🛡️</div><div>
-    <b>GuardRush: Gate Defense</b>
-    <span>Wave-defense action — coming soon · <a href="/guardrush-privacy/">Privacy</a></span>
-  </div></div>
-  <footer>© 2026 Ege Güneş</footer>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="en">EN</button>·<button type="button" data-set="tr">TR</button>
+  </div>
+  <header>
+    <h1>Ege Güneş</h1>
+    <p data-en>Independent developer making iOS games and apps. Small, polished, and built to be played or used every day.</p>
+    <p data-tr>iOS oyunları ve uygulamaları geliştiren bağımsız geliştirici. Küçük, özenli ve her gün oynanmak ya da kullanılmak için.</p>
+  </header>
+
+  <h2 data-en>Games</h2><h2 data-tr>Oyunlar</h2>
+
+  <article class="app">
+    <img src="/assets/icons/guardrush.png" alt="GuardRush icon" width="88" height="88">
+    <div>
+      <h3>GuardRush: Gate Defense</h3>
+      <div class="tag" data-en>Epic wave defense</div><div class="tag" data-tr>Destansı dalga savunması</div>
+      <p data-en>Pick a hero, hold the gate and survive endless enemy waves. Three classes, six bosses, 48 items and a permanent mastery tree.</p>
+      <p data-tr>Kahramanını seç, kapıyı tut ve bitmeyen düşman dalgalarından sağ çık. Üç sınıf, altı boss, 48 eşya ve kalıcı ustalık ağacı.</p>
+      <div class="chips"><span>Action</span><span>iPhone</span><span>Game Center</span></div>
+      <div class="links">
+        <a class="store" href="https://apps.apple.com/app/id6791997758"><span data-en>View on the App Store</span><span data-tr>App Store'da gör</span></a>
+        <a href="/guardrush-privacy/"><span data-en>Privacy</span><span data-tr>Gizlilik</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article class="app">
+    <img src="/assets/icons/balloonrush.png" alt="BalloonRush icon" width="88" height="88">
+    <div>
+      <h3>BalloonRush: Pop &amp; Relax</h3>
+      <div class="tag" data-en>Pop balloons, chase the high score</div><div class="tag" data-tr>Balonları patlat, rekoru kovala</div>
+      <p data-en>A calm but exciting balloon popper. Build combos, trigger surprise events and avoid the black balloon. Play for 1, 3 or 5 minutes, or with no timer.</p>
+      <p data-tr>Sakin ama heyecanlı bir balon patlatma oyunu. Kombo yap, sürpriz olayları tetikle, siyah balondan uzak dur. 1, 3 ya da 5 dakika, ya da süresiz oyna.</p>
+      <div class="chips"><span>Casual</span><span>iPhone · iPad</span><span>Game Center</span></div>
+      <div class="links">
+        <a class="store" href="https://apps.apple.com/app/id6787749083"><span data-en>View on the App Store</span><span data-tr>App Store'da gör</span></a>
+        <a href="/balloonrush-privacy/"><span data-en>Privacy</span><span data-tr>Gizlilik</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article class="app soon">
+    <img src="/assets/icons/castlerush.png" alt="CastleRush icon" width="88" height="88">
+    <div>
+      <h3>CastleRush: Siege Duel</h3>
+      <div class="tag" data-en>Lane-based castle battles</div><div class="tag" data-tr>Şerit tabanlı kale savaşları</div>
+      <p data-en>Build, send your army down the lane and bring the enemy castle down.</p>
+      <p data-tr>İnşa et, ordunu şeride sal ve düşman kalesini yık.</p>
+      <span class="badge"><span data-en>Coming soon</span><span data-tr>Yakında</span></span>
+    </div>
+  </article>
+
+  <h2 data-en>Apps</h2><h2 data-tr>Uygulamalar</h2>
+
+  <article class="app">
+    <img src="/assets/icons/tasky.png" alt="Tasky icon" width="88" height="88">
+    <div>
+      <h3>Tasky - Task Manager</h3>
+      <div class="tag" data-en>Assign and track team tasks</div><div class="tag" data-tr>Ekip görevlerini ata ve takip et</div>
+      <p data-en>Simple task assignment for small teams: invite teammates with a code, assign work with priorities and due dates, and follow progress from one dashboard.</p>
+      <p data-tr>Küçük ekipler için sade görev atama: ekip arkadaşlarını kodla davet et, öncelik ve son tarihle iş ata, ilerlemeyi tek panelden izle.</p>
+      <div class="chips"><span>Productivity</span><span>iPhone</span></div>
+      <div class="links">
+        <a class="store" href="https://apps.apple.com/app/id6758614630"><span data-en>View on the App Store</span><span data-tr>App Store'da gör</span></a>
+        <a href="https://skyconis.com/legal/tasky-gizlilik-politikasi.html"><span data-en>Privacy</span><span data-tr>Gizlilik</span></a>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    <span>© 2026 Ege Güneş</span>
+    <a href="mailto:ege.gunes@skyconis.com"><span data-en>Contact</span><span data-tr>İletişim</span></a>
+  </footer>
 </main>
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("lang"); } catch (e) {}
+    var lang = saved || ((navigator.language || "en").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
+    function apply(l) {
+      document.documentElement.lang = l;
+      document.querySelectorAll(".lang button").forEach(function (b) {
+        b.setAttribute("aria-pressed", b.dataset.set === l ? "true" : "false");
+      });
+    }
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        apply(b.dataset.set);
+        try { localStorage.setItem("lang", b.dataset.set); } catch (e) {}
+      });
+    });
+    apply(lang);
+  })();
+</script>
 </body>
 </html>
