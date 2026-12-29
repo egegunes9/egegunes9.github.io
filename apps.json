@@ -14,5 +14,13 @@
     "taglineEN": "Pop balloons, chase the high score",
     "taglineTR": "Balonları patlat, rekoru kovala",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/b5/ae/13b5ae68-73bf-4c17-08fd-4acb08f1417f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+    "id": "6758614630",
+    "bundleId": "skyconis.TaskAssignmentApp",
+    "name": "Tasky - Task Manager",
+    "taglineEN": "Assign and track team tasks",
+    "taglineTR": "Ekip görevlerini ata ve takip et",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/33/5c/a8335c1b-a621-48eb-c3ee-ab534827c65a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   }
 ]
